@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1390" viewBox="0 0 1800 1390" role="img" aria-labelledby="title desc">
+<title id="title">PrepLens AI complete project workflow</title>
+<desc id="desc">Six stage workflow from React setup and FastAPI authentication through resume parsing, interview planning, live avatar or simulation, evaluation, Neon PostgreSQL persistence, and results.</desc>
+<defs>
+<filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0f172a" flood-opacity="0.07"/></filter>
+<marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M2 2 L10 6 L2 10" fill="none" stroke="#64748b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fbff"/><stop offset="1" stop-color="#eef5ff"/></linearGradient>
+</defs>
+<rect width="1800" height="1390" fill="url(#bg)"/>
+<rect x="48" y="35" width="1704" height="95" rx="22" fill="#0f172a"/>
+<g font-family="Inter,Arial,sans-serif">
+
+<text x="78" y="78" font-size="31" font-weight="800" fill="#ffffff">PrepLens AI · Complete Project Workflow</text>
+<text x="78" y="108" font-size="16" font-weight="400" fill="#cbd5e1">React frontend → FastAPI backend → AI services → Neon PostgreSQL → feedback</text>
+<text x="60" y="160" font-size="16" font-weight="800" fill="#0369a1">FRONTEND · React</text>
+<text x="475" y="160" font-size="16" font-weight="800" fill="#4338ca">BACKEND · FastAPI</text>
+<text x="1285" y="160" font-size="16" font-weight="800" fill="#0f766e">AI SERVICES + DATABASE</text>
+<rect x="60" y="182" width="335" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="60" y="182" width="7" height="142" rx="3.5" fill="#0284c7"/>
+<text x="84" y="220" font-size="20" font-weight="700" fill="#0f172a">Landing + account</text>
+<text x="84" y="250" font-size="15" font-weight="400" fill="#475569">Choose guest demo or sign in</text>
+<text x="84" y="273" font-size="15" font-weight="400" fill="#475569">Select role and experience level</text>
+<text x="84" y="296" font-size="15" font-weight="400" fill="#475569">Frontend stores the login token</text>
+<rect x="475" y="182" width="730" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="475" y="182" width="7" height="142" rx="3.5" fill="#4f46e5"/>
+<rect x="1077" y="197" width="108" height="25" rx="12" fill="#4f46e5" opacity="0.12"/>
+<text x="1092" y="215" font-size="11" font-weight="700" fill="#4f46e5">API</text>
+<text x="499" y="220" font-size="20" font-weight="700" fill="#0f172a">1  Entry, auth and metadata</text>
+<text x="499" y="250" font-size="15" font-weight="400" fill="#475569">CORS allows configured frontend origins</text>
+<text x="499" y="273" font-size="15" font-weight="400" fill="#475569">Register/login uses bcrypt + JWT</text>
+<text x="499" y="296" font-size="15" font-weight="400" fill="#475569">Roles and levels come from /api/meta/roles</text>
+<rect x="1285" y="182" width="455" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="1285" y="182" width="7" height="142" rx="3.5" fill="#0f766e"/>
+<rect x="1612" y="197" width="108" height="25" rx="12" fill="#0f766e" opacity="0.12"/>
+<text x="1627" y="215" font-size="11" font-weight="700" fill="#0f766e">DATABASE</text>
+<text x="1309" y="220" font-size="20" font-weight="700" fill="#0f172a">Neon PostgreSQL · users</text>
+<text x="1309" y="250" font-size="15" font-weight="400" fill="#475569">Stores account, password hash, preferences</text>
+<text x="1309" y="273" font-size="15" font-weight="400" fill="#475569">JWT is signed by backend; password hash</text>
+<text x="1309" y="296" font-size="15" font-weight="400" fill="#475569">is checked during login</text>
+<path d="M405 253 L463 253" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1215 253 L1273 253" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M840 333 L840 355" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="60" y="366" width="335" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="60" y="366" width="7" height="142" rx="3.5" fill="#0284c7"/>
+<text x="84" y="404" font-size="20" font-weight="700" fill="#0f172a">Interview setup</text>
+<text x="84" y="434" font-size="15" font-weight="400" fill="#475569">Optionally upload PDF, DOCX, or TXT</text>
+<text x="84" y="457" font-size="15" font-weight="400" fill="#475569">POST /api/interviews/demo or /setup</text>
+<text x="84" y="480" font-size="15" font-weight="400" fill="#475569">Accounts can reuse a saved resume</text>
+<rect x="475" y="366" width="730" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="475" y="366" width="7" height="142" rx="3.5" fill="#4f46e5"/>
+<rect x="1077" y="381" width="108" height="25" rx="12" fill="#4f46e5" opacity="0.12"/>
+<text x="1092" y="399" font-size="11" font-weight="700" fill="#4f46e5">SERVICE</text>
+<text x="499" y="404" font-size="20" font-weight="700" fill="#0f172a">2  Resume and calibration</text>
+<text x="499" y="434" font-size="15" font-weight="400" fill="#475569">Extract text in memory; parse skills/projects</text>
+<text x="499" y="457" font-size="15" font-weight="400" fill="#475569">Match expected skills by role and level</text>
+<text x="499" y="480" font-size="15" font-weight="400" fill="#475569">Save parsed text/profile for the session</text>
+<rect x="1285" y="366" width="455" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="1285" y="366" width="7" height="142" rx="3.5" fill="#7c3aed"/>
+<rect x="1612" y="381" width="108" height="25" rx="12" fill="#7c3aed" opacity="0.12"/>
+<text x="1627" y="399" font-size="11" font-weight="700" fill="#7c3aed">IF RESUME</text>
+<text x="1309" y="404" font-size="20" font-weight="700" fill="#0f172a">Groq · resume extraction</text>
+<text x="1309" y="434" font-size="15" font-weight="400" fill="#475569">Required when a resume is uploaded</text>
+<text x="1309" y="457" font-size="15" font-weight="400" fill="#475569">Creates structured skills and projects</text>
+<text x="1309" y="480" font-size="15" font-weight="400" fill="#475569">Upload fails clearly if Groq is unavailable</text>
+<path d="M405 437 L463 437" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1215 437 L1273 437" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
+<path d="M840 517 L840 539" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="60" y="550" width="335" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="60" y="550" width="7" height="142" rx="3.5" fill="#0284c7"/>
+<text x="84" y="588" font-size="20" font-weight="700" fill="#0f172a">Session opens</text>
+<text x="84" y="618" font-size="15" font-weight="400" fill="#475569">Receive greeting and interview ID</text>
+<text x="84" y="641" font-size="15" font-weight="400" fill="#475569">Navigate to /interview/:id</text>
+<text x="84" y="664" font-size="15" font-weight="400" fill="#475569">Show selected mode and topics</text>
+<rect x="475" y="550" width="730" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="475" y="550" width="7" height="142" rx="3.5" fill="#4f46e5"/>
+<rect x="1077" y="565" width="108" height="25" rx="12" fill="#4f46e5" opacity="0.12"/>
+<text x="1092" y="583" font-size="11" font-weight="700" fill="#4f46e5">SERVICE</text>
+<text x="499" y="588" font-size="20" font-weight="700" fill="#0f172a">3  Plan and create interview</text>
+<text x="499" y="618" font-size="15" font-weight="400" fill="#475569">Demo uses fixed role questions</text>
+<text x="499" y="641" font-size="15" font-weight="400" fill="#475569">Full plan uses Groq or preset fallback</text>
+<text x="499" y="664" font-size="15" font-weight="400" fill="#475569">Build prompt/greeting; save interview row</text>
+<rect x="1285" y="550" width="455" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="1285" y="550" width="7" height="142" rx="3.5" fill="#7c3aed"/>
+<rect x="1612" y="565" width="108" height="25" rx="12" fill="#7c3aed" opacity="0.12"/>
+<text x="1627" y="583" font-size="11" font-weight="700" fill="#7c3aed">OPTIONAL</text>
+<text x="1309" y="588" font-size="20" font-weight="700" fill="#0f172a">Groq · interview planner</text>
+<text x="1309" y="618" font-size="15" font-weight="400" fill="#475569">Generates resume-aware questions</text>
+<text x="1309" y="641" font-size="15" font-weight="400" fill="#475569">Preset questions are used for demos</text>
+<text x="1309" y="664" font-size="15" font-weight="400" fill="#475569">and service failures</text>
+<path d="M405 621 L463 621" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1215 621 L1273 621" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
+<path d="M840 701 L840 723" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="60" y="734" width="335" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="60" y="734" width="7" height="142" rx="3.5" fill="#0284c7"/>
+<text x="84" y="772" font-size="20" font-weight="700" fill="#0f172a">Interview room</text>
+<text x="84" y="802" font-size="15" font-weight="400" fill="#475569">Avatar iframe OR text / browser speech</text>
+<text x="84" y="825" font-size="15" font-weight="400" fill="#475569">Send practice answers to /chat</text>
+<text x="84" y="848" font-size="15" font-weight="400" fill="#475569">Show interviewer reply and timer</text>
+<rect x="475" y="734" width="730" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="475" y="734" width="7" height="142" rx="3.5" fill="#4f46e5"/>
+<rect x="1077" y="749" width="108" height="25" rx="12" fill="#4f46e5" opacity="0.12"/>
+<text x="1092" y="767" font-size="11" font-weight="700" fill="#4f46e5">TWO MODES</text>
+<text x="499" y="772" font-size="20" font-weight="700" fill="#0f172a">4  Run conversation</text>
+<text x="499" y="802" font-size="15" font-weight="400" fill="#475569">Avatar: create Beyond Presence agent + URL</text>
+<text x="499" y="825" font-size="15" font-weight="400" fill="#475569">Practice: /chat asks Groq or preset next question</text>
+<text x="499" y="848" font-size="15" font-weight="400" fill="#475569">Append each practice turn to transcript</text>
+<rect x="1285" y="734" width="455" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="1285" y="734" width="7" height="142" rx="3.5" fill="#7c3aed"/>
+<rect x="1612" y="749" width="108" height="25" rx="12" fill="#7c3aed" opacity="0.12"/>
+<text x="1627" y="767" font-size="11" font-weight="700" fill="#7c3aed">OPTIONAL</text>
+<text x="1309" y="772" font-size="20" font-weight="700" fill="#0f172a">Beyond Presence + Groq</text>
+<text x="1309" y="802" font-size="15" font-weight="400" fill="#475569">Beyond Presence runs the live avatar</text>
+<text x="1309" y="825" font-size="15" font-weight="400" fill="#475569">Groq replies in practice mode</text>
+<text x="1309" y="848" font-size="15" font-weight="400" fill="#475569">Browser speech runs in React</text>
+<path d="M405 805 L463 805" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1215 805 L1273 805" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
+<path d="M840 885 L840 907" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="60" y="918" width="335" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="60" y="918" width="7" height="142" rx="3.5" fill="#0284c7"/>
+<text x="84" y="956" font-size="20" font-weight="700" fill="#0f172a">Finish interview</text>
+<text x="84" y="986" font-size="15" font-weight="400" fill="#475569">Click End &amp; Score Interview</text>
+<text x="84" y="1009" font-size="15" font-weight="400" fill="#475569">POST /api/interviews/:id/complete</text>
+<text x="84" y="1032" font-size="15" font-weight="400" fill="#475569">Optionally paste avatar transcript</text>
+<rect x="475" y="918" width="730" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="475" y="918" width="7" height="142" rx="3.5" fill="#4f46e5"/>
+<rect x="1077" y="933" width="108" height="25" rx="12" fill="#4f46e5" opacity="0.12"/>
+<text x="1092" y="951" font-size="11" font-weight="700" fill="#4f46e5">SERVICE</text>
+<text x="499" y="956" font-size="20" font-weight="700" fill="#0f172a">5  Sync transcript and evaluate</text>
+<text x="499" y="986" font-size="15" font-weight="400" fill="#475569">Use app transcript, manual text, or avatar sync</text>
+<text x="499" y="1009" font-size="15" font-weight="400" fill="#475569">Score four dimensions and find skill gaps</text>
+<text x="499" y="1032" font-size="15" font-weight="400" fill="#475569">Groq JSON evaluation or deterministic fallback</text>
+<rect x="1285" y="918" width="455" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="1285" y="918" width="7" height="142" rx="3.5" fill="#7c3aed"/>
+<rect x="1612" y="933" width="108" height="25" rx="12" fill="#7c3aed" opacity="0.12"/>
+<text x="1627" y="951" font-size="11" font-weight="700" fill="#7c3aed">OPTIONAL</text>
+<text x="1309" y="956" font-size="20" font-weight="700" fill="#0f172a">Groq · evaluator</text>
+<text x="1309" y="986" font-size="15" font-weight="400" fill="#475569">Returns structured score and feedback</text>
+<text x="1309" y="1009" font-size="15" font-weight="400" fill="#475569">Fallback scoring uses answer length</text>
+<text x="1309" y="1032" font-size="15" font-weight="400" fill="#475569">and matched expected skills</text>
+<path d="M405 989 L463 989" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1215 989 L1273 989" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)" stroke-dasharray="7 7"/>
+<path d="M840 1069 L840 1091" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="60" y="1102" width="335" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="60" y="1102" width="7" height="142" rx="3.5" fill="#0284c7"/>
+<text x="84" y="1140" font-size="20" font-weight="700" fill="#0f172a">Results + dashboard</text>
+<text x="84" y="1170" font-size="15" font-weight="400" fill="#475569">Demo: score preview only</text>
+<text x="84" y="1193" font-size="15" font-weight="400" fill="#475569">Account: full gaps and study plan</text>
+<text x="84" y="1216" font-size="15" font-weight="400" fill="#475569">Role-filtered history and score trend</text>
+<rect x="475" y="1102" width="730" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="475" y="1102" width="7" height="142" rx="3.5" fill="#4f46e5"/>
+<rect x="1077" y="1117" width="108" height="25" rx="12" fill="#4f46e5" opacity="0.12"/>
+<text x="1092" y="1135" font-size="11" font-weight="700" fill="#4f46e5">API</text>
+<text x="499" y="1140" font-size="20" font-weight="700" fill="#0f172a">6  Return and display report</text>
+<text x="499" y="1170" font-size="15" font-weight="400" fill="#475569">Save report; mark interview completed</text>
+<text x="499" y="1193" font-size="15" font-weight="400" fill="#475569">Authorize full history by user ID</text>
+<text x="499" y="1216" font-size="15" font-weight="400" fill="#475569">Return preview or full report to frontend</text>
+<rect x="1285" y="1102" width="455" height="142" rx="18" fill="white" stroke="#dbe4ee" stroke-width="1.5" filter="url(#shadow)"/>
+<rect x="1285" y="1102" width="7" height="142" rx="3.5" fill="#0f766e"/>
+<rect x="1612" y="1117" width="108" height="25" rx="12" fill="#0f766e" opacity="0.12"/>
+<text x="1627" y="1135" font-size="11" font-weight="700" fill="#0f766e">DATABASE</text>
+<text x="1309" y="1140" font-size="20" font-weight="700" fill="#0f172a">Neon PostgreSQL · history</text>
+<text x="1309" y="1170" font-size="15" font-weight="400" fill="#475569">users → interviews → evaluation_reports</text>
+<text x="1309" y="1193" font-size="15" font-weight="400" fill="#475569">Stores plans, transcripts, scores, gaps</text>
+<text x="1309" y="1216" font-size="15" font-weight="400" fill="#475569">and study plans via SQLAlchemy</text>
+<path d="M405 1173 L463 1173" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<path d="M1215 1173 L1273 1173" fill="none" stroke="#64748b" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="60" y="1280" width="1680" height="70" rx="16" fill="#e2e8f0"/>
+<text x="84" y="1308" font-size="15" font-weight="600" fill="#334155">Solid arrows: main application flow and database writes</text>
+<text x="84" y="1334" font-size="15" font-weight="400" fill="#475569">Dashed arrows: conditional AI calls. Resume analysis requires Groq; planning, chat, and scoring retain their fallbacks.</text>
+</g></svg>
